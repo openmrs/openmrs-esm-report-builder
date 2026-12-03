@@ -200,7 +200,6 @@ const ReportBuilderShellInner: React.FC = () => {
                                     {section.items.map((item) => (
                                         <SideNavMenuItem
                                             key={item.path}
-                                            renderIcon={item.icon}
                                             isActive={isActive(item.path, item.activePaths)}
                                             onClick={() => navigate(item.path)}
                                         >
